@@ -32,7 +32,7 @@ jobs:
     needs: [get_body, should_run]
     if: ${{ needs.should_run.outputs.should_run == 'true' }}
     container:
-      image: yshavit/mdq:0.8.1@sha256:asdf
+      image: yshavit/mdq:0.11.0@sha256:d232a927b951121e89f0d7ab5f82df6d2b7315fec58020d1a9cf65c55e448a0b
     outputs:
       json: ${{ steps.get_checkbox.outputs.json }}
     steps:
